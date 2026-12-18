@@ -46,7 +46,6 @@ ai-gateway/
 ├── .gitignore
 ├── bench.py
 ├── docker-compose.yml
-├── main.py
 ├── models.json
 ├── pytest.ini
 └── requirements.txt
