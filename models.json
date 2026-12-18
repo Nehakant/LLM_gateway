@@ -1,0 +1,49 @@
+[
+  {
+    "id": "fake/echo",
+    "capabilities": [
+      "chat",
+      "streaming"
+    ]
+  },
+  {
+    "id": "fake/error",
+    "capabilities": [
+      "chat",
+      "streaming"
+    ]
+  },
+  {
+    "id": "groq/openai/gpt-oss-20b",
+    "capabilities": [
+      "chat",
+      "streaming"
+    ]
+  },
+  {
+    "id": "gemini/gemini-2.5-flash",
+    "capabilities": [
+      "chat",
+      "streaming"
+    ]
+  },
+  {
+    "id": "fake/error-backup",
+    "capabilities": [
+      "chat",
+      "streaming"
+    ],
+    "fallbacks": [
+      "fake/echo"
+    ]
+  },
+  {
+    "id": "fake/priced",
+    "capabilities": [
+      "chat",
+      "streaming"
+    ],
+    "input_price": 10000,
+    "output_price": 10000
+  }
+]
