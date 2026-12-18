@@ -52,7 +52,6 @@ ai-gateway/
 └── requirements.txt
 ```
 
-*Note: Update this structure if your actual folders or filenames differ.*
 
 ## Requirements
 
@@ -102,20 +101,20 @@ pip install -r requirements.txt
 
 Create a `.env` file in the project root and configure the required environment variables.
 
-Example:
+env file used in project:
 
 ```env
 OPENAI_API_KEY=your_openai_api_key
 ANTHROPIC_API_KEY=your_anthropic_api_key
 GEMINI_API_KEY=your_gemini_api_key
-
+GROQ_API_KEY=your_groq_api_key
+REQUEST_TIMEOUT=
 DATABASE_URL=postgresql+asyncpg://user:password@localhost:5432/llm_gateway
 REDIS_URL=redis://localhost:6379
+RATE_LIMIT_PER_MINUTE=
+OTLP_ENDPOINT=
 ```
 
-Use only the variables supported by your application's actual configuration.
-
-**Security:** Never commit `.env` files, API keys, passwords, or other secrets to GitHub.
 
 ## Running the Application
 
