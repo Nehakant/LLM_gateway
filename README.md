@@ -236,10 +236,6 @@ Potential areas for further development:
 - More comprehensive observability dashboards.
 - Advanced benchmarking and performance optimization.
 
-## License
-
-Add your preferred open-source license here before publishing the project.
-
 ---
 
 **LLM Gateway** — A unified interface for integrating, routing, monitoring, and managing multiple LLM providers.
